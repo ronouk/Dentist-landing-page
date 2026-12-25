@@ -1,0 +1,10 @@
+# Ignore dependency folders
+node_modules/
+venv/
+.playwright-cli
+
+# Ignore environment/secret files
+.env
+
+# Ignore all log files
+*.log
